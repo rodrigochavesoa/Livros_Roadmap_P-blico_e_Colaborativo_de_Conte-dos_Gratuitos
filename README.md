@@ -28,7 +28,7 @@ git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
 cd SEU_REPOSITORIO
 ```
 
-2. Explore o roadmap inicial em [PROMPT.md](PROMPT.md#L1).
+2. Explore o roadmap inicial.
 
 **Estrutura sugerida do repositório**
 
